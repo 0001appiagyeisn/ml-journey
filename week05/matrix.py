@@ -85,7 +85,7 @@ if __name__ == "__main__":
     prices = [25, 20, 18, 10]
     print(mat_vec(sales, prices))
     print(transpose(sales))
-    print("Food totals: ",row_totals(transpose(sales))) 
+    print("Food totals: ",row_totals(transpose(sales)))
 
     sales = [[12, 8, 5, 10], [15, 6, 7, 9], [10, 9, 4, 12]]
     sell_cost = [[25, 15], [20, 11], [18, 10], [10,5]]
