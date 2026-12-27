@@ -1,4 +1,3 @@
-from multiprocessing import Value
 import sys
 from stats import mean,std_dev,median
 
