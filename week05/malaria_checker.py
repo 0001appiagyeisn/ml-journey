@@ -7,8 +7,6 @@ def bayes(prior,sensitivity,false_pos):
     yes = prior * sensitivity + (1 - prior) * false_pos
     return prior * sensitivity / yes
     
-if __name__ == "__main__":
-    main()
 
 seasons = {"dry": 0.02, "normal": 0.05, "rainy": 0.20}
 
